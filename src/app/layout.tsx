@@ -57,11 +57,20 @@ export const metadata: Metadata = {
     url: "/",
     title: siteTitle,
     description: siteDescription,
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Ryo Pakaya — Software Engineer and Content Creator",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: siteTitle,
     description: siteDescription,
+    images: ["/opengraph-image"],
   },
   robots: {
     index: true,
@@ -81,7 +90,10 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${geistSans.variable} ${geistMono.variable}`}
     >
       <body>
-        <ThemeProvider><StructuredData />{children}</ThemeProvider>
+        <ThemeProvider>
+          <StructuredData />
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   );

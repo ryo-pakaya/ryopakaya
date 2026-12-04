@@ -1,4 +1,3 @@
-
 "use client";
 
 import { motion } from "motion/react";
@@ -59,12 +58,12 @@ export function About() {
   return (
     <section
       id="about"
-      className="relative scroll-mt-24 overflow-hidden border-t border-border"
+      className="border-border relative scroll-mt-24 overflow-hidden border-t"
     >
       <div className="mx-auto max-w-7xl px-5 py-24 sm:px-8 sm:py-32 lg:px-12 lg:py-40">
         {/* Section heading */}
         <div className="mb-20 flex items-center justify-between">
-          <span className="text-xs font-medium uppercase tracking-[0.2em] text-accent">
+          <span className="text-accent text-xs font-medium tracking-[0.2em] uppercase">
             02 / The Person Behind
           </span>
 
@@ -82,7 +81,7 @@ export function About() {
           <div>
             <motion.h2
               variants={itemVariants}
-              className="font-display text-[clamp(3rem,7vw,7rem)] font-bold leading-[0.95] tracking-[-0.065em]"
+              className="font-display text-[clamp(3rem,7vw,7rem)] leading-[0.95] font-bold tracking-[-0.065em]"
             >
               NOT JUST
               <br />
@@ -98,28 +97,27 @@ export function About() {
             variants={itemVariants}
             className="flex flex-col justify-end lg:pb-3"
           >
-            <span className="mb-5 text-xs uppercase tracking-[0.2em] text-muted">
+            <span className="text-muted mb-5 text-xs tracking-[0.2em] uppercase">
               A little introduction
             </span>
 
-            <p className="text-lg leading-8 text-foreground sm:text-xl">
-              Hey, I&apos;m Ryo Pakaya. A Software Engineer and Content
-              Creator based in Indonesia.
+            <p className="text-foreground text-lg leading-8 sm:text-xl">
+              I&apos;m Ryo Pakaya, a Software Engineer and Content Creator based
+              in Bekasi, Indonesia.
             </p>
 
-            <p className="mt-5 text-sm leading-7 text-muted sm:text-base">
-              I spend my days building digital experiences, exploring
-              creative ideas, and documenting little pieces of life
-              along the way.
+            <p className="text-muted mt-5 text-sm leading-7 sm:text-base">
+              I spend my days building digital experiences, exploring creative
+              ideas, and documenting little pieces of life along the way.
             </p>
 
-            <p className="mt-5 text-sm leading-7 text-muted sm:text-base">
+            <p className="text-muted mt-5 text-sm leading-7 sm:text-base">
               I believe life is more interesting when we keep learning,
               creating, and trying things we have never done before.
             </p>
 
-            <div className="mt-8 flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-accent">
-              <span className="size-2 rounded-full bg-accent" />
+            <div className="text-accent mt-8 flex items-center gap-2 text-xs font-medium tracking-wider uppercase">
+              <span className="bg-accent size-2 rounded-full" />
               Always a work in progress
             </div>
           </motion.div>
@@ -129,15 +127,15 @@ export function About() {
         <div className="mt-32">
           <div className="mb-10 flex items-end justify-between gap-4">
             <div>
-              <span className="text-xs uppercase tracking-[0.2em] text-muted">
+              <span className="text-muted text-xs tracking-[0.2em] uppercase">
                 Different sides, one person
               </span>
-              <h3 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-4xl">
+              <h3 className="font-display mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
                 A little bit of everything.
               </h3>
             </div>
 
-            <span className="hidden font-mono text-xs text-muted sm:block">
+            <span className="text-muted hidden font-mono text-xs sm:block">
               03 IDENTITIES
             </span>
           </div>
@@ -157,10 +155,10 @@ export function About() {
                   key={identity.number}
                   variants={itemVariants}
                   whileHover={{ y: -7 }}
-                  className="group relative flex min-h-[340px] flex-col justify-between overflow-hidden rounded-2xl border border-border bg-surface p-7 transition-colors duration-300 hover:border-accent/50 sm:p-8"
+                  className="group border-border bg-surface hover:border-accent/50 relative flex min-h-[340px] flex-col justify-between overflow-hidden rounded-2xl border p-7 transition-colors duration-300 sm:p-8"
                 >
                   <div className="flex items-start justify-between">
-                    <span className="font-mono text-xs text-muted">
+                    <span className="text-muted font-mono text-xs">
                       / {identity.number}
                     </span>
 
@@ -176,13 +174,13 @@ export function About() {
                       {identity.title}
                     </h4>
 
-                    <p className="mt-4 text-sm leading-7 text-muted">
+                    <p className="text-muted mt-4 text-sm leading-7">
                       {identity.description}
                     </p>
                   </div>
 
-                  <div className="mt-8 flex items-center justify-between border-t border-border pt-5">
-                    <span className="text-[10px] font-medium tracking-[0.15em] text-muted">
+                  <div className="border-border mt-8 flex items-center justify-between border-t pt-5">
+                    <span className="text-muted text-[10px] font-medium tracking-[0.15em]">
                       {identity.detail}
                     </span>
 
@@ -203,23 +201,21 @@ export function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="mt-24 border-y border-border py-12 sm:py-16"
+          className="border-border mt-24 border-y py-12 sm:py-16"
         >
-          <span className="text-xs uppercase tracking-[0.2em] text-muted">
+          <span className="text-muted text-xs tracking-[0.2em] uppercase">
             A personal reminder
           </span>
 
-          <p className="mt-6 max-w-5xl font-display text-3xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+          <p className="font-display mt-6 max-w-5xl text-3xl leading-tight font-semibold tracking-tight sm:text-5xl lg:text-6xl">
             &ldquo;Life is too interesting to be defined by just one
             thing.&rdquo;
           </p>
 
           <div className="mt-8 flex items-center justify-between">
-            <span className="text-xs text-muted">
-              — Ryo Pakaya
-            </span>
+            <span className="text-muted text-xs">— Ryo Pakaya</span>
 
-            <span className="text-xs font-mono text-accent">
+            <span className="text-accent font-mono text-xs">
               KEEP EXPLORING.
             </span>
           </div>

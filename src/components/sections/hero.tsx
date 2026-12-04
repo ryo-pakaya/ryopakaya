@@ -69,7 +69,7 @@ export function Hero() {
             >
               <a
                 href="#works"
-                className="group bg-accent inline-flex items-center gap-3 rounded-full px-6 py-4 text-sm font-semibold text-white transition-transform hover:scale-105"
+                className="group bg-accent focus-visible:ring-offset-background inline-flex items-center gap-3 rounded-full px-6 py-4 text-sm font-semibold text-[#17191d] transition-transform hover:scale-105 focus-visible:ring-2 focus-visible:ring-[#17191d] focus-visible:ring-offset-2 focus-visible:outline-none"
               >
                 Explore my works
                 <ArrowUpRight

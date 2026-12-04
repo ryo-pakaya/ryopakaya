@@ -22,13 +22,37 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
+const siteTitle = "Ryo Pakaya — Software Engineer & Content Creator";
+const siteDescription =
+  "Personal website of Ryo Pakaya. Software Engineer, Content Creator, and curious explorer sharing projects, ideas, and stories.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ryopakaya.com"),
   title: {
-    default: "Ryo Pakaya — Software Engineer & Content Creator",
+    default: siteTitle,
     template: "%s | Ryo Pakaya",
   },
-  description:
-    "The personal website of Ryo Pakaya. Software Engineer, Content Creator, and creative individual exploring technology and everyday life.",
+  description: siteDescription,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    siteName: "Ryo Pakaya",
+    locale: "en_US",
+    url: "/",
+    title: siteTitle,
+    description: siteDescription,
+  },
+  twitter: {
+    card: "summary",
+    title: siteTitle,
+    description: siteDescription,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({

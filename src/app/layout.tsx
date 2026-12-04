@@ -24,15 +24,28 @@ const geistMono = Geist_Mono({
 
 const siteTitle = "Ryo Pakaya — Software Engineer & Content Creator";
 const siteDescription =
-  "Personal website of Ryo Pakaya. Software Engineer, Content Creator, and curious explorer sharing projects, ideas, and stories.";
+  "The personal portfolio of Ryo Pakaya, a software engineer and content creator exploring technology, creativity, and digital experiences.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ryopakaya.com"),
+  applicationName: "Ryo Pakaya",
   title: {
     default: siteTitle,
     template: "%s | Ryo Pakaya",
   },
   description: siteDescription,
+  authors: [{ name: "Ryo Pakaya", url: "https://ryopakaya.com" }],
+  creator: "Ryo Pakaya",
+  publisher: "Ryo Pakaya",
+  keywords: [
+    "Ryo Pakaya",
+    "Software Engineer",
+    "Content Creator",
+    "Personal Portfolio",
+    "Technology",
+    "Creativity",
+    "Digital Experiences",
+  ],
   alternates: {
     canonical: "/",
   },
@@ -45,7 +58,7 @@ export const metadata: Metadata = {
     description: siteDescription,
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: siteTitle,
     description: siteDescription,
   },

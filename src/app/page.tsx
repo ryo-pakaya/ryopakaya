@@ -1,6 +1,7 @@
 import { Navbar } from "@/components/layout/navbar";
 import { Hero } from "@/components/sections/hero";
 import { About } from "@/components/sections/about";
+import { Works } from "@/components/sections/works";
 
 export default function Home() {
   return (
@@ -12,19 +13,7 @@ export default function Home() {
 
         <About />
 
-        <section
-          id="works"
-          className="border-border border-t px-5 py-24 sm:px-8 lg:px-12"
-        >
-          <div className="mx-auto max-w-7xl">
-            <span className="text-accent text-xs tracking-[0.2em] uppercase">
-              03 / Selected Works
-            </span>
-            <h2 className="font-display mt-5 text-4xl font-bold tracking-tight sm:text-6xl">
-              Things I&apos;ve built.
-            </h2>
-          </div>
-        </section>
+        <Works />
 
         <section
           id="journal"

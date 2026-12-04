@@ -16,29 +16,32 @@ const navigation = [
 export function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
+  const closeMenu = () => setMenuOpen(false);
+
   return (
     <header className="sticky top-0 z-50 border-b border-border/70 bg-background/85 backdrop-blur-xl">
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
         <Link
           href="/"
-          onClick={() => setMenuOpen(false)}
+          onClick={closeMenu}
           className="font-display text-xl font-bold tracking-tight"
         >
           RYO PAKAYA<span className="text-accent">®</span>
         </Link>
 
+        {/* Desktop Navigation */}
         <div className="hidden items-center gap-8 md:flex">
           {navigation.map((item) => (
-            <Link
+            <a
               key={item.label}
               href={item.href}
               className="text-sm text-muted transition-colors hover:text-accent"
             >
               {item.label}
-            </Link>
+            </a>
           ))}
 
-          <Link
+          <a
             href="#contact"
             className="group flex items-center gap-2 rounded-full bg-foreground px-5 py-3 text-sm font-medium text-background transition-transform hover:scale-105"
           >
@@ -47,9 +50,10 @@ export function Navbar() {
               size={15}
               className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
             />
-          </Link>
+          </a>
         </div>
 
+        {/* Actions */}
         <div className="flex items-center gap-3">
           <ThemeToggle />
 
@@ -57,7 +61,7 @@ export function Navbar() {
             type="button"
             aria-label={menuOpen ? "Close menu" : "Open menu"}
             aria-expanded={menuOpen}
-            onClick={() => setMenuOpen(!menuOpen)}
+            onClick={() => setMenuOpen((prev) => !prev)}
             className="flex size-10 items-center justify-center rounded-full border border-border transition-colors hover:bg-surface-secondary md:hidden"
           >
             {menuOpen ? <X size={19} /> : <Menu size={19} />}
@@ -65,6 +69,7 @@ export function Navbar() {
         </div>
       </nav>
 
+      {/* Mobile Navigation */}
       <AnimatePresence>
         {menuOpen && (
           <motion.div
@@ -82,23 +87,23 @@ export function Navbar() {
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: index * 0.07 }}
                 >
-                  <Link
+                  <a
                     href={item.href}
-                    onClick={() => setMenuOpen(false)}
+                    onClick={closeMenu}
                     className="block py-3 font-display text-3xl font-semibold tracking-tight"
                   >
                     {item.label}
-                  </Link>
+                  </a>
                 </motion.div>
               ))}
 
-              <Link
+              <a
                 href="#contact"
-                onClick={() => setMenuOpen(false)}
+                onClick={closeMenu}
                 className="mt-4 flex items-center gap-2 text-sm font-medium text-accent"
               >
                 Let&apos;s talk <ArrowUpRight size={16} />
-              </Link>
+              </a>
             </div>
           </motion.div>
         )}

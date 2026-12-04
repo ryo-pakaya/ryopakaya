@@ -59,7 +59,7 @@ export function About() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden border-t border-border"
+      className="relative scroll-mt-24 overflow-hidden border-t border-border"
     >
       <div className="mx-auto max-w-7xl px-5 py-24 sm:px-8 sm:py-32 lg:px-12 lg:py-40">
         {/* Section heading */}

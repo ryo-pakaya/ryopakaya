@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { motion } from "motion/react";
 import { ArrowDown, ArrowUpRight, MapPin } from "lucide-react";
 
@@ -68,7 +67,7 @@ export function Hero() {
               transition={{ duration: 0.7 }}
               className="mt-10 flex flex-wrap items-center gap-4"
             >
-              <Link
+              <a
                 href="#works"
                 className="group bg-accent inline-flex items-center gap-3 rounded-full px-6 py-4 text-sm font-semibold text-white transition-transform hover:scale-105"
               >
@@ -77,14 +76,14 @@ export function Hero() {
                   size={17}
                   className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
                 />
-              </Link>
+              </a>
 
-              <Link
+              <a
                 href="#about"
                 className="border-border hover:bg-surface-secondary inline-flex items-center gap-2 rounded-full border px-6 py-4 text-sm font-semibold transition-colors"
               >
                 More about me
-              </Link>
+              </a>
             </motion.div>
           </motion.div>
 
@@ -133,13 +132,13 @@ export function Hero() {
             A LITTLE BIT OF EVERYTHING
           </span>
 
-          <Link
+          <a
             href="#about"
             aria-label="Scroll to about section"
             className="border-border hover:bg-accent flex size-11 items-center justify-center rounded-full border transition-colors hover:text-white"
           >
             <ArrowDown size={18} />
-          </Link>
+          </a>
         </motion.div>
       </div>
     </section>
